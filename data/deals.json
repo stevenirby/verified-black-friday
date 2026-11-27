@@ -1780,5 +1780,16 @@
     "link": "https://dailytimetracking.com/",
     "link_type": "official",
     "last_checked": "2026-11-25"
+  },
+  {
+    "category": "SaaS",
+    "service": "Channel Surfer",
+    "status": "Live",
+    "deal": "Supporter Monthly is 50% off with BLACKFRIDAY50. Accounts without an active paid subscription pay US$4.50/month for six months, then US$9/month.",
+    "dates": "Nov 27\u201330, 2026 (ends 23:59 GMT)",
+    "ends": "2026-11-30",
+    "link": "https://channelsurfer.tv/upgrade/?code=BLACKFRIDAY50",
+    "link_type": "official",
+    "last_checked": "2026-11-27"
   }
 ]
